@@ -249,6 +249,7 @@ PUBLICATIONS = [
             # "paper": "/publication/fastperm/fastperm.pdf",
             "arXiv": "https://arxiv.org/abs/2602.00898",
             "code": "https://github.com/BehroozZare/fast-permute",
+            "bibtex": "/publication/fastperm/zarebavani2026fast.bib",
             # "video": "/publication/iskra/iskra.mp4",
             # "supplementary": "#",
             # "talk": "#",
