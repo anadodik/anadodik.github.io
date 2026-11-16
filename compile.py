@@ -4,6 +4,7 @@ from data import PERSON, INTRO, PUBLICATIONS
 
 RESOURCE_ICONS = {
     "paper": "fa-solid fa-file-pdf",
+    "extended-abstract": "fa-solid fa-file-pdf",
     "arXiv": "ai ai-arxiv ai-5x ai-border ai-inverse",
     "supplementary": "fa-solid fa-file-zipper",
     "code": "fa-solid fa-code",
@@ -20,6 +21,7 @@ RESOURCE_ICONS = {
 
 RESOURCE_READABLE_NAMES = {
     "paper": "Paper",
+    "extended-abstract": "Extended Abstract",
     "arXiv": "arXiv",
     "supplementary": "Supplemental",
     "code": "Code",

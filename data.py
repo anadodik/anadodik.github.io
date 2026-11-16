@@ -288,6 +288,7 @@ PUBLICATIONS = [
             "supplementary": "/publication/meschers/supplemental.mp4",
             # "talk": "#",
             "bibtex": "/publication/meschers/meschers.bib",
+            "extended-abstract": "https://openreview.net/pdf?id=5t8nqWUjvN",
         },
         featured_image="featured.webp",
     ),
